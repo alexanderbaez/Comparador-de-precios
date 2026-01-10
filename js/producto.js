@@ -48,7 +48,7 @@ guardarBtn.addEventListener("click", () => {
 
     fetch(`${API_BASE_URL}/productos`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {"Content-Type": "application/json"},
         body: JSON.stringify(producto)
     })
         .then(res => {
